@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block konten %}
+<details class="card tint-blue" id="panel-data">
+  <summary><h2>Ekspor &amp; impor data</h2><span class="muted">Cadangkan atau pindahkan data Anda (CSV dan JSON)</span></summary>
+  <div class="pisah">
+    <div>
+      <h3>Ekspor</h3>
+      <p class="muted">Unduh salinan seluruh transaksi. JSON juga membawa target tabungan.</p>
+      <div class="aksi-baris">
+        <a class="btn ghost" href="/api/export/csv" download data-ekspor="CSV">Unduh CSV</a>
+        <a class="btn ghost" href="/api/export/json" download data-ekspor="JSON">Unduh JSON</a>
+      </div>
+    </div>
+    <form id="form-impor" autocomplete="off">
+      <h3>Impor</h3>
+      <label>Berkas (.csv atau .json)<input name="berkas" type="file" accept=".csv,.json,application/json,text/csv"></label>
+      <label>Cara impor
+        <select name="mode">
+          <option value="gabung">Gabungkan dengan data saat ini</option>
+          <option value="ganti">Ganti seluruh data</option>
+        </select>
+      </label>
+      <div class="aksi-baris"><button id="btn-impor" type="submit" class="btn">Impor data</button></div>
+      <div class="msg" id="msg-impor" role="status"></div>
+    </form>
+  </div>
+</details>
+<section class="card">
+  <div class="toolbar">
+    <input id="f-q" type="search" placeholder="Cari catatan atau kategori" aria-label="Cari transaksi">
+    <select id="f-jenis" aria-label="Filter jenis">
+      <option value="">Semua jenis</option>
+      <option value="masuk">Uang masuk</option>
+      <option value="keluar">Uang keluar</option>
+    </select>
+    <input id="f-kategori" list="kategori-list" placeholder="Kategori" aria-label="Filter kategori">
+    <button id="f-reset" type="button" class="btn ghost">Reset</button>
+  </div>
+  <p id="jumlah" class="muted" aria-live="polite"></p>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">Tanggal</th><th scope="col">Kategori</th><th scope="col">Catatan</th><th scope="col" class="num">Nominal</th><th scope="col"><span class="sr-only">Aksi</span></th></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table></div>
+  <p id="state" class="state">Memuat data…</p>
+  <div class="aksi-tengah"><button id="btn-lagi" type="button" class="btn ghost" hidden>Tampilkan lebih banyak</button></div>
+</section>
+
+{% endblock %}
