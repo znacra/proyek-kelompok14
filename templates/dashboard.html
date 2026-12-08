@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block konten %}
+<section class="hero-row">
+  <article class="hero" aria-labelledby="lbl-saldo">
+    <div class="hero-top"><span class="label" id="lbl-saldo">Total saldo</span><span id="saldo-badge" class="badge"></span></div>
+    <strong id="saldo" class="saldo">Rp&nbsp;0</strong>
+    <span id="net-bulan" class="pill"></span>
+    <div class="flow" id="flow" role="img" aria-label="Perbandingan pemasukan dan pengeluaran"><i class="in"></i><i class="out"></i></div>
+    <dl class="stats">
+      <div>
+        <dt><span class="ico in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7 7 17M17 17H7V7"/></svg></span>Total pemasukan</dt>
+        <dd id="masuk" class="in">Rp&nbsp;0</dd>
+      </div>
+      <div>
+        <dt><span class="ico out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>Total pengeluaran</dt>
+        <dd id="keluar" class="out">Rp&nbsp;0</dd>
+      </div>
+      <div>
+        <dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>Jumlah transaksi</dt>
+        <dd id="jumlah">0</dd>
+      </div>
+    </dl>
+  </article>
+
+  <section class="card tint-pink">
+    <h2>Target tabungan</h2>
+    <div id="goal-view"></div>
+    <a class="link" href="/target">Kelola target</a>
+  </section>
+</section>
+
+<div class="row2">
+  <section class="card">
+    <h2>Arus kas 6 bulan terakhir</h2>
+    <div id="chart" class="chart"></div>
+    <p class="legend"><span><i class="in"></i>Masuk</span><span><i class="out"></i>Keluar</span></p>
+    <p id="chart-scale" class="muted chart-scale"></p>
+  </section>
+
+  <section class="card">
+    <div class="bar"><h2>Transaksi terbaru</h2><a class="link" href="/transaksi">Lihat semua</a></div>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">Tanggal</th><th scope="col">Kategori</th><th scope="col">Catatan</th><th scope="col" class="num">Nominal</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table></div>
+    <p id="state" class="state"></p>
+  </section>
+</div>
+{% endblock %}
