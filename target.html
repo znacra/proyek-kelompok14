@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block konten %}
+<section class="card tint-pink">
+  <div class="bar"><h2>Ringkasan target</h2><button id="btn-target-baru" class="btn" type="button">Target baru</button></div>
+  <dl class="stats">
+    <div><dt>Total target</dt><dd id="t-total">Rp&nbsp;0</dd></div>
+    <div><dt>Dana terkumpul</dt><dd id="t-kumpul" class="in">Rp&nbsp;0</dd></div>
+    <div><dt>Saldo bebas</dt><dd id="t-bebas">Rp&nbsp;0</dd></div>
+    <div><dt>Target tercapai</dt><dd id="t-capai">0</dd></div>
+  </dl>
+  <p class="muted" style="margin-top:14px">Saldo bebas = total saldo dikurangi dana yang sudah dialokasikan ke target. Setor dana ke target untuk menaikkan progresnya.</p>
+</section>
+
+<div id="goal-list" class="goals"></div>
+<p id="state" class="state"></p>
+
+<dialog id="dlg-goal" aria-labelledby="goal-judul">
+  <form id="form-goal" autocomplete="off">
+    <h2 id="goal-judul">Target baru</h2>
+    <input type="hidden" name="id">
+    <label>Nama target<input name="nama" maxlength="50" placeholder="Contoh: Laptop baru"></label>
+    <label>Target nominal (Rp)<input name="target" type="text" inputmode="decimal" data-uang pattern="[0-9][0-9.,]*" placeholder="0" required></label>
+    <p class="msg" id="msg-goal" role="alert"></p>
+    <div class="aksi">
+      <button type="button" id="goal-batal" class="btn ghost">Batal</button>
+      <button type="submit" class="btn">Simpan target</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-alokasi" aria-labelledby="alokasi-judul">
+  <form id="form-alokasi" autocomplete="off">
+    <h2 id="alokasi-judul">Setor dana</h2>
+    <input type="hidden" name="id"><input type="hidden" name="aksi">
+    <p class="isi" id="alokasi-info"></p>
+    <label>Nominal (Rp)<input name="nominal" type="text" inputmode="decimal" data-uang pattern="[0-9][0-9.,]*" placeholder="0" required></label>
+    <p class="msg" id="msg-alokasi" role="alert"></p>
+    <div class="aksi">
+      <button type="button" id="alokasi-batal" class="btn ghost">Batal</button>
+      <button type="submit" class="btn" id="alokasi-ok">Simpan</button>
+    </div>
+  </form>
+</dialog>
+{% endblock %}
