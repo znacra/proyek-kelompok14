@@ -1,0 +1,85 @@
+{
+  "aplikasi": "Financial Tracker",
+  "versi": 2,
+  "diekspor": "2026-12-08T04:52:57",
+  "transaksi": [
+    {
+      "id": "f4562b06",
+      "nominal": 15000,
+      "jenis": "keluar",
+      "kategori": "Makan",
+      "catatan": "Sarapan",
+      "tanggal": "2026-12-07T09:10"
+    },
+    {
+      "id": "35127df7",
+      "nominal": 60000,
+      "jenis": "keluar",
+      "kategori": "Tagihan",
+      "catatan": "Paket data",
+      "tanggal": "2026-12-06T18:20"
+    },
+    {
+      "id": "18e4d7ec",
+      "nominal": 50000,
+      "jenis": "keluar",
+      "kategori": "Hiburan",
+      "catatan": "Nonton bioskop",
+      "tanggal": "2026-12-05T13:15"
+    },
+    {
+      "id": "e1be0000",
+      "nominal": 500000,
+      "jenis": "masuk",
+      "kategori": "Gaji",
+      "catatan": "Honor asisten",
+      "tanggal": "2026-12-04T10:00"
+    },
+    {
+      "id": "3829c931",
+      "nominal": 75000,
+      "jenis": "keluar",
+      "kategori": "Belanja",
+      "catatan": "Alat tulis",
+      "tanggal": "2026-12-03T19:00"
+    },
+    {
+      "id": "cc4b62ac",
+      "nominal": 18000,
+      "jenis": "keluar",
+      "kategori": "Transport",
+      "catatan": "Ojek ke kampus",
+      "tanggal": "2026-12-02T07:45"
+    },
+    {
+      "id": "8f8d5569",
+      "nominal": 25000,
+      "jenis": "keluar",
+      "kategori": "Makan",
+      "catatan": "Makan siang kantin",
+      "tanggal": "2026-12-01T12:30"
+    },
+    {
+      "id": "811e5384",
+      "nominal": 2500000,
+      "jenis": "masuk",
+      "kategori": "Uang Saku",
+      "catatan": "Kiriman bulanan",
+      "tanggal": "2026-12-01T08:00"
+    }
+  ],
+  "target_tabungan": [
+    {
+      "id": "91084aa7",
+      "nama": "Laptop baru",
+      "target": 8000000,
+      "terkumpul": 1000000
+    },
+    {
+      "id": "d27018be",
+      "nama": "Liburan akhir tahun",
+      "target": 2000000,
+      "terkumpul": 0
+    }
+  ]
+}
