@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block konten %}
+<section class="card">
+  <h2>Arus kas bulanan</h2>
+  <div id="chart" class="chart"></div>
+  <p class="legend"><span><i class="in"></i>Masuk</span><span><i class="out"></i>Keluar</span></p>
+  <p id="chart-scale" class="muted chart-scale"></p>
+</section>
+<div class="grid">
+  <section class="card tint-pink"><h2><i class="dot out"></i>Pengeluaran per kategori</h2><div id="bars-keluar"></div></section>
+  <section class="card tint-blue"><h2><i class="dot in"></i>Pemasukan per kategori</h2><div id="bars-masuk"></div></section>
+</div>
+{% endblock %}
