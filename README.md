@@ -22,7 +22,7 @@ progresnya.
 - Nominal otomatis berformat titik ribuan (`1500000` menjadi `1.500.000`)
 - Uang masuk berwarna hijau, uang keluar berwarna merah
 
-## Anggota Kelompok
+## Anggota Kelompok E-14
 
 | Nama | NPM | GitHub | Bagian yang dikerjakan |
 |---|---|---|---|
